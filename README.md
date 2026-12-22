@@ -6,7 +6,6 @@
 Master’s Student in Applied Computing
 
 ### 🖥️ Currently studying
-[![Haskell](https://img.shields.io/badge/Haskell-5e5086?logo=haskell&logoColor=white)](#)
 [![eBPF](https://img.shields.io/badge/eBPF-4B8BBE?logo=linux&logoColor=white)](#) 
 
 ---
